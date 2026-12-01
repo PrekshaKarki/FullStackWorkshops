@@ -2,26 +2,28 @@
 <html>
 <head>
 
-<style>
-	
-</style>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+
 	<link rel="stylesheet" type="text/css" href="Style.css">
-	<title>Document</title>
+
+	<title>My Website</title>
+
 </head>
+
 <body> 
 
+<!-- Navigation Bar -->
 
-<header>
+<header id="home">
 
 	<nav> 
 		<ul>
-  <li><a href="default.asp">Home</a></li>
-  <li><a href="courses">Courses</a></li>
-  <li><a href="contact.asp">Favourite</a></li>
-  <li><a href="about.asp">Contact</a></li>
-  <li><a href="about.asp">About</a></li>
+  <li><a href="#home">Home</a></li>
+  <li><a href="#courses">Courses</a></li>
+  <li><a href="#favourites">Favourites</a></li>
+  <li><a href="#contact">Contact</a></li>
+  <li><a href="#about">About</a></li>
   
 </ul>
 	 </nav>
@@ -30,39 +32,108 @@
 
 <main> 
 
-<section id ="courses">
-	
-	<article>
+<!-- Photo Section -->
+<section class="photo-section">
+	 <div class="photo-placeholder">
+                Your photo will go here
+            </div>
+
+            </section>
+
+ <!-- Courses Section -->
+        <section id="courses">
+        	 <h1>My Courses</h1>
+
+            <div class="course-container">
+
+                <!-- Course 1 -->
+    <article>
+    	 <div class="course-box">
 		<h3>Full Stack Development</h3>
+	</div>
+
 		<p>Focuses on building complete web applications by working with frontend technologies, backend development, databases, and server-side programming.</p>
 		
 	</article>
 
+           
+                 <!-- Course 2 -->
 
-	<article>
+     <article>
+     	<div class="course-box">
 		<h3>Concept of AI</h3>
+	</div>
+
         <p> Explores the fundamentals of Artificial Intelligence (AI), including intelligent systems, machine learning, and how AI is used to solve real-world problems.</p>
 
 	</article>
 
+	             <!-- Course 3 -->
+
 	<article>
+		 <div class="course-box">
 		<h3> Object-Oriented Design and Programming</h3>
+	</div>
+
 		<p> Covers object-oriented programming principles such as classes, objects, inheritance, encapsulation, and polymorphism to develop structured and reusable software.</p>
 	</article>
 
-	<article>
-		<h3> Computational Mathematics</h3>
-		<p> Covers mathematical concepts and techniques used in computing, including algebra, vectors, matrices, calculus, and problem-solving methods.</p>
-	</article>
+
+                 <!-- Course 4 -->
 
 	<article>
+		<div class="course-box">
+		<h3> Computational Mathematics</h3>
+	</div>
+
+		<p> Covers mathematical concepts and techniques used in computing, including algebra, vectors, matrices, calculus, and problem-solving methods.</p>
+	</article>
+  
+
+                   <!-- Course 5 -->
+
+	<article>
+
+		<div class="course-box">
 		<h3> Internet Software Architecture </h3>
+	</div>
 		<p> Explores how web-based software systems are designed, structured, and connected, including client-server architecture, web protocols, and application integration.</p>
 	</article>
 
 
-
 </section>
+
+
+
+<!-- Video Section -->
+<section id="video-section">
+
+            <h1>My Video</h1>
+
+            <video width="500" controls>
+                <source src="video.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+        </section>
+
+
+        <!-- Other Navigation Sections -->
+        <section id="favourite">
+            <h1>Favourite</h1>
+        </section>
+
+        <section id="contact">
+            <h1>Contact</h1>
+        </section>
+
+        <section id="about">
+            <h1>About</h1>
+        </section>
+
+
+
+
 
 
 </main>
