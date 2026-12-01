@@ -1,146 +1,173 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-
-	<link rel="stylesheet" type="text/css" href="Style.css">
-
-	<title>My Website</title>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses</title>
+    <link rel="stylesheet" href="Style.css">
 </head>
 
-<body> 
+<body>
 
-<!-- Navigation Bar -->
+    <!-- Navigation Bar -->
+    <header id="home">
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#favourite">Favourite</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<header id="home">
+    <!-- Main Photo Section -->
+    <section class="photo-section">
+        <img src="images/architecture.jpeg" alt="Study Workspace">
+    </section>
 
-	<nav> 
-		<ul>
-  <li><a href="#home">Home</a></li>
-  <li><a href="#courses">Courses</a></li>
-  <li><a href="#favourites">Favourites</a></li>
-  <li><a href="#contact">Contact</a></li>
-  <li><a href="#about">About</a></li>
-  
-</ul>
-	 </nav>
+    <!-- Courses Section -->
+    <section id="courses">
 
-</header>
+        <h1>My Courses</h1>
 
-<main> 
+        <div class="course-container">
 
-<!-- Photo Section -->
-<section class="photo-section">
-	 <div class="photo-placeholder">
-                Your photo will go here
-            </div>
+            <!-- Full Stack Development -->
+            <article>
+                <div class="course-box">
+                    <img src="images/fullstack.jpeg" alt="Full Stack Development">
+                    <h3>Full Stack Development</h3>
+                </div>
 
-            </section>
+                <p>
+                    Focuses on building complete web applications using
+                    frontend technologies, backend development, databases
+                    and server-side programming.
+                </p>
+            </article>
 
- <!-- Courses Section -->
-        <section id="courses">
-        	 <h1>My Courses</h1>
+            <!-- Concept of AI -->
+            <article>
+                <div class="course-box">
+                    <img src="images/ai.jpeg" alt="Concept of AI">
+                    <h3>Concept of AI</h3>
+                </div>
 
-            <div class="course-container">
+                <p>
+                    Introduces the fundamentals of Artificial Intelligence,
+                    intelligent systems and machine learning to solve
+                    real-world problems.
+                </p>
+            </article>
 
-                <!-- Course 1 -->
-    <article>
-    	 <div class="course-box">
-		<h3>Full Stack Development</h3>
-	</div>
+            <!-- OODP -->
+            <article>
+                <div class="course-box">
+                    <img src="images/oopd.jpeg" alt="Object-Oriented Programming">
+                    <h3>Object-Oriented Design and Programming</h3>
+                </div>
 
-		<p>Focuses on building complete web applications by working with frontend technologies, backend development, databases, and server-side programming.</p>
-		
-	</article>
+                <p>
+                    Covers classes, objects, inheritance, encapsulation
+                    and polymorphism to develop structured and reusable
+                    software.
+                </p>
+            </article>
 
-           
-                 <!-- Course 2 -->
+            <!-- Computational Mathematics -->
+            <article>
+                <div class="course-box">
+                    <img src="images/mathematics.jpeg" alt="Computational Mathematics">
+                    <h3>Computational Mathematics</h3>
+                </div>
 
-     <article>
-     	<div class="course-box">
-		<h3>Concept of AI</h3>
-	</div>
+                <p>
+                    Covers algebra, vectors, matrices and calculus
+                    to solve mathematical problems related to computing.
+                </p>
+            </article>
 
-        <p> Explores the fundamentals of Artificial Intelligence (AI), including intelligent systems, machine learning, and how AI is used to solve real-world problems.</p>
+            <!-- Internet Software Architecture -->
+            <article>
+                <div class="course-box">
+                    <img src="images/architecture.jpeg" alt="Internet Software Architecture">
+                    <h3>Internet Software Architecture</h3>
+                </div>
 
-	</article>
+                <p>
+                    Explores the design and structure of web-based
+                    software, including client-server architecture,
+                    web protocols and application integration.
+                </p>
+            </article>
 
-	             <!-- Course 3 -->
+        </div>
 
-	<article>
-		 <div class="course-box">
-		<h3> Object-Oriented Design and Programming</h3>
-	</div>
+    </section>
 
-		<p> Covers object-oriented programming principles such as classes, objects, inheritance, encapsulation, and polymorphism to develop structured and reusable software.</p>
-	</article>
+    <!-- Video Section -->
+    <section id="video-section">
 
+        <h1>My Video</h1>
 
-                 <!-- Course 4 -->
+        <video width="560" controls>
+            <source src="videos/myvideo.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
 
-	<article>
-		<div class="course-box">
-		<h3> Computational Mathematics</h3>
-	</div>
+    </section>
 
-		<p> Covers mathematical concepts and techniques used in computing, including algebra, vectors, matrices, calculus, and problem-solving methods.</p>
-	</article>
-  
+    <!-- Favourite Section -->
+    <section id="favourite">
 
-                   <!-- Course 5 -->
+        <h1>My Favourite</h1>
 
-	<article>
+        <p>
+            Here are some of my favourite things and interests.
+            I enjoy learning new skills, exploring technology
+            and being creative.
+        </p>
 
-		<div class="course-box">
-		<h3> Internet Software Architecture </h3>
-	</div>
-		<p> Explores how web-based software systems are designed, structured, and connected, including client-server architecture, web protocols, and application integration.</p>
-	</article>
+    </section>
 
+    <!-- Contact Section -->
+    <section id="contact">
 
-</section>
+        <h1>Contact Me</h1>
 
+        <p>
+            Email:
+            <a href="mailto:yourname@gmail.com">yourname@gmail.com</a>
+        </p>
 
+        <p>Phone: +977 98XXXXXXXX</p>
 
-<!-- Video Section -->
-<section id="video-section">
+        <p>Location: Kathmandu, Nepal</p>
 
-            <h1>My Video</h1>
+    </section>
 
-            <video width="500" controls>
-                <source src="video.mp4" type="video/mp4">
-                Your browser does not support video.
-            </video>
+    <!-- About Section -->
+    <section id="about">
 
-        </section>
+        <h1>About Me</h1>
 
+        <p>
+            Hello! Welcome to my webpage. I am a computing student
+            interested in technology, programming and web development.
+            This website provides an overview of the courses I am
+            currently studying.
+        </p>
 
-        <!-- Other Navigation Sections -->
-        <section id="favourite">
-            <h1>Favourite</h1>
-        </section>
+    </section>
 
-        <section id="contact">
-            <h1>Contact</h1>
-        </section>
-
-        <section id="about">
-            <h1>About</h1>
-        </section>
-
-
-
-
-
-
-</main>
-
-
-
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Courses. All Rights Reserved.</p>
+    </footer>
 
 </body>
-
 </html>

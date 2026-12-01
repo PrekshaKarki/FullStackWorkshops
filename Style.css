@@ -1,161 +1,186 @@
 
-/* General Page Styling */
-
+/* General Styling */
 body {
-    background-color: #9DCAEB;
-    font-family: Arial, sans-serif;
     margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #9DCAEB;
+    color: #00004C;
 }
-
 
 /* Navigation Bar */
-
 nav {
     background-color: #00004C;
-    padding: 15px;
+    padding: 18px;
 }
 
-ul {
-    display: flex;
-    justify-content: space-between;
+nav ul {
     list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
     margin: 0;
-    padding: 10px;
+    padding: 0;
 }
 
-a {
-    text-decoration: none;
+nav ul li a {
     color: white;
+    text-decoration: none;
     font-size: 18px;
-    font-weight: bold;
 }
 
-a:hover {
+nav ul li a:hover {
     color: #9DCAEB;
 }
 
-
-/* Photo Section */
-
+/* Main Photo Section */
 .photo-section {
-    margin: 40px;
-    height: 300px;
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
 }
 
-.photo-placeholder {
-    background-color: #D6EAF8;
+.photo-section img {
+    width: 100%;
     height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #00004C;
-    font-size: 20px;
+    object-fit: cover;
 }
-
 
 /* Courses Section */
-
 #courses {
-    padding: 30px;
+    padding: 60px 8%;
+    text-align: center;
 }
 
-h1 {
-    color: #00004C;
-    text-align: center;
-    font-size: 30px;
+#courses h1 {
+    font-size: 32px;
     margin-bottom: 40px;
 }
 
-
-/* Course Container */
-
+/* Course Grid */
 .course-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 35px;
 }
 
-
-/* Individual Course */
-
-article {
-    text-align: center;
+/* Course Boxes */
+.course-box {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: white;
 }
 
+.course-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
 
-/* Square Course Boxes */
+/* Course Hover Effect */
+.course-box:hover img {
+    transform: scale(1.05);
+}
 
-.course-box {
-    background-color: white;
-    aspect-ratio: 1 / 1;
+/* Course Titles */
+.course-box h3 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
     width: 100%;
     box-sizing: border-box;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 2px 4px 8px gray;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-h3 {
-    color: #00004C;
+    margin: 0;
+    padding: 20px 10px;
+    background-color: rgba(0, 0, 76, 0.75);
+    color: white;
     font-size: 20px;
+    text-align: center;
 }
-
 
 /* Course Descriptions */
-
 article p {
-    color: #333333;
-    font-size: 15px;
+    font-size: 16px;
     line-height: 1.6;
+    text-align: center;
     margin-top: 15px;
-    padding: 0 5px;
 }
-
 
 /* Video Section */
-
 #video-section {
     text-align: center;
-    padding: 40px;
+    padding: 50px 20px;
 }
 
-video {
+#video-section video {
     max-width: 100%;
-    height: auto;
+    border-radius: 10px;
 }
 
-
-/* Other Sections */
-
-#favourite, #contact, #about {
-    padding: 40px;
-    min-height: 150px;
+/* Favourite Section */
+#favourite {
+    background-color: white;
+    padding: 50px 10%;
+    text-align: center;
 }
 
+/* Contact Section */
+#contact {
+    background-color: #D6EAF8;
+    padding: 50px 10%;
+    text-align: center;
+}
 
-/* Responsive Layout */
+#contact a {
+    color: #00004C;
+}
 
-@media (max-width: 700px) {
+/* About Section */
+#about {
+    background-color: white;
+    padding: 50px 10%;
+    text-align: center;
+}
+
+/* Section Text */
+#favourite p,
+#contact p,
+#about p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #00004C;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
 
     .course-container {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    ul {
+    nav ul {
+        gap: 20px;
         flex-wrap: wrap;
-        gap: 15px;
     }
-
 }
 
-@media (max-width: 450px) {
+@media screen and (max-width: 500px) {
 
     .course-container {
         grid-template-columns: 1fr;
     }
 
+    .course-box h3 {
+        font-size: 18px;
+    }
 }
